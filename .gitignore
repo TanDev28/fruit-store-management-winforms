@@ -1,0 +1,16 @@
+# Visual Studio user files and build output
+.vs/
+**/bin/
+**/obj/
+*.user
+*.suo
+
+# NuGet packages can be restored from packages.config
+packages/
+SqlServerTypes/
+
+# Local and generated files
+*.log
+*.db
+*.mdf
+*.ldf
